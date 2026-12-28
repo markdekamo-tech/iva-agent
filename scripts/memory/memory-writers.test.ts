@@ -1155,7 +1155,7 @@ void test("write_card fact не затирает внешнюю правку п�
     },
     context,
   );
-  assert.equal(reply.ok, true, JSON.stringify(reply));
+  assert.equal(reply?.ok, true, JSON.stringify(reply));
   const after = readFileSync(file, "utf8");
   assert.ok(after.includes("edited"), "внешняя правка цела");
   assert.ok(after.includes("audit record"), "запись fact легла в Log");
